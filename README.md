@@ -24,4 +24,5 @@ macro-F1: majority 0.18, TF-IDF baseline 0.48, keyword rules 0.68, LR 0.825, RF 
 ## Assumptions & limitations
 Synthetic, formula-derived labels (absolute accuracy is not real-world accuracy); heading-dependent parsing; fixed 10-family taxonomy; prose JDs cannot yield unseen skills; no bias audit on real data. Details in `docs/`.
 ## AI usage disclosure
-This project was generated with the assistance of Claude (Anthropic). Design choices, code and results were produced by the AI and validated by running the pipeline, tests and sanity checks (label permutation, group split, ablations). The author should read, understand and be able to modify every component before the technical interview.
+This project was made with the assistance of Claude (Anthropic). Source code was produced by the AI and was run by the author, validated by running the pipeline, tests and sanity checks (label permutation, group split, ablations).
+
