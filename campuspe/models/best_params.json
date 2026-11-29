@@ -1,0 +1,1 @@
+{"min_samples_leaf": 10, "max_iter": 100, "max_depth": 4, "learning_rate": 0.03, "l2_regularization": 5}
